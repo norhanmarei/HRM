@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using HRM.Models;
-
+// practice for coderabbit
 namespace HRM.Controllers;
 
 public class HomeController : Controller
